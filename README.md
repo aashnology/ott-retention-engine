@@ -6,7 +6,7 @@ A deterministic churn-scoring and next-best-action pipeline for an OTT subscript
 
 ## 1. What Is the Dataset
 
-**Kaggle Dataset Used: Netflix Customer Churn & Engagement Analytics**
+**Kaggle Dataset Used: [Netflix Customer Churn & Engagement Analytics]([url](https://www.kaggle.com/datasets/zeyadmohamed26/netflix-customer-churn-and-engagement-analytics))**
 
 `data/netflix_customer_churn.csv` holds **5,000 subscriber records across 14 attributes**:
 
