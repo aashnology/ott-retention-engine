@@ -61,7 +61,7 @@ Because of first-match precedence, 703 at-risk users *match* the downgrade rule,
 
 - **Data & scoring engine:** Python 3.11+, Pandas, NumPy
 - **Open-source AI & validation:** Ollama (`llama3.2` / `mistral`), Pydantic v2, Requests, regex numeric verifier
-- **Frontend & deployment:** HTML5, Tailwind CSS, Chart.js, PapaParse, GitHub Pages
+- **Frontend & deployment:** HTML5, Tailwind CSS, Chart.js, PapaParse, GitHub Pages (Claude did it)
 
 ### Quickstart
 
