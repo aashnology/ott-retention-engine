@@ -1,0 +1,9 @@
+.env
+.env.*
+API
+*.pem
+*.key
+*token*
+*secret*
+__pycache__/
+.ipynb_checkpoints/
