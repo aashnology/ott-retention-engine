@@ -7,3 +7,9 @@ API
 *secret*
 __pycache__/
 .ipynb_checkpoints/
+
+# Ignore heavy raw YouTube CSVs and IDE files
+Youtube/*_youtube_trending_data.csv
+Youtube/*_youtube_trending_light.csv
+Youtube/.idea/
+

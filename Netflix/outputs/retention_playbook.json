@@ -1,0 +1,94 @@
+{
+  "validation_status": "FALLBACK_USED",
+  "source": "template",
+  "generated_at": "2026-11-27T07:43:15+00:00",
+  "metrics_file": "C:\\Users\\91809\\Downloads\\ott-retention-engine\\outputs\\summary_metrics.json",
+  "unverified_numbers": [],
+  "notes": [
+    "LLM unavailable or invalid: cannot reach Ollama at http://localhost:11434: ConnectionError"
+  ],
+  "playbook": {
+    "executive_summary": "Of 5,000 subscribers, 2,515 have churned, an overall churn rate of 50.3%. Monthly recurring revenue at risk is 27,907.47 (40.79% of 68,417.0 total MRR). Assuming a 25% save rate, targeted interventions would protect about 6,976.87 in MRR.",
+    "top_3_churn_drivers": [
+      {
+        "rank": 1,
+        "driver": "inactivity bucket: 30d+",
+        "evidence": "2,469 users churn at 75.09%, a lift of 1.493 versus the overall rate, with 612.1 excess churners and 23,291.81 MRR at risk.",
+        "recommended_focus": "Prioritise this cohort in the inactivity bucket retention workflow and track its churn rate weekly."
+      },
+      {
+        "rank": 2,
+        "driver": "subscription type: Basic",
+        "evidence": "1,661 users churn at 61.83%, a lift of 1.229 versus the overall rate, with 191.5 excess churners and 6,275.02 MRR at risk.",
+        "recommended_focus": "Prioritise this cohort in the subscription type retention workflow and track its churn rate weekly."
+      },
+      {
+        "rank": 3,
+        "driver": "payment method: Crypto",
+        "evidence": "995 users churn at 59.7%, a lift of 1.187 versus the overall rate, with 93.5 excess churners and 6,014.69 MRR at risk.",
+        "recommended_focus": "Prioritise this cohort in the payment method retention workflow and track its churn rate weekly."
+      }
+    ],
+    "ffm_downgrade_strategy": {
+      "target_segment": "High-risk subscribers on higher-priced plans who show declining activity (703 users currently routed to the downgrade offer).",
+      "rationale": "Basic subscribers churn at 61.83% across 1,661 users. Offering a lower-cost or ad-supported tier keeps price-sensitive users inside the revenue base instead of losing them entirely.",
+      "offer_design": "Present Basic or FFM Ad-Supported as an opt-in alternative at the moment of cancellation intent, preserving profiles and watch history.",
+      "risks": "Downgrades lower average revenue per user and can cannibalise subscribers who would have stayed on their current plan.",
+      "success_metrics": [
+        "Downgrade acceptance rate among offered users",
+        "Three-month retention of downgraded users versus a holdout group",
+        "Net MRR retained after accounting for downgrade revenue loss"
+      ]
+    },
+    "automated_campaign_templates": [
+      {
+        "action": "No Intervention (Monitor)",
+        "target_audience": "Low-risk subscribers with healthy recent activity",
+        "channel": "None (internal monitoring)",
+        "subject_line": "No outbound message",
+        "message_body": "No customer-facing message. Keep these accounts in the weekly risk-score refresh and escalate only if their tier changes.",
+        "call_to_action": "Monitor"
+      },
+      {
+        "action": "Automated Genre Re-Engagement Push",
+        "target_audience": "Medium-risk subscribers whose activity has slipped",
+        "channel": "Push notification and email",
+        "subject_line": "New picks in your favorite genre",
+        "message_body": "Hi {first_name}, we added fresh titles in the genre you watch most. Pick up where you left off with a recommendation list built around your taste.",
+        "call_to_action": "See my picks"
+      },
+      {
+        "action": "Auto-Pay Incentive + 15-Day Grace Lock",
+        "target_audience": "Subscribers with payment-related churn risk",
+        "channel": "Email and in-app banner",
+        "subject_line": "Keep your plan running without interruption",
+        "message_body": "Hi {first_name}, switch to auto-pay and your account stays protected by a grace period if a payment ever fails. It takes under a minute to set up.",
+        "call_to_action": "Turn on auto-pay"
+      },
+      {
+        "action": "Tier Downgrade Offer (to Basic or FFM Ad-Supported)",
+        "target_audience": "Price-sensitive, high-risk subscribers on higher-cost plans",
+        "channel": "Email and in-app offer",
+        "subject_line": "A lighter plan that still fits you",
+        "message_body": "Hi {first_name}, if your viewing has changed, you can move to a lower-cost plan instead of leaving. Keep your profiles and watch history and change plans again whenever you like.",
+        "call_to_action": "Compare plans"
+      },
+      {
+        "action": "Targeted Retention Outreach",
+        "target_audience": "Critical-risk subscribers with the highest revenue exposure",
+        "channel": "Personal email and retention-team call",
+        "subject_line": "We would like to hear from you",
+        "message_body": "Hi {first_name}, we noticed you have not been around lately and want to make sure the service works for you. A member of our team can help with any issue or find a plan that suits you better.",
+        "call_to_action": "Talk to our team"
+      },
+      {
+        "action": "Multi-Profile Family Share Prompt",
+        "target_audience": "Single-profile subscribers who could share the account",
+        "channel": "In-app prompt and email",
+        "subject_line": "Make it a shared watchlist",
+        "message_body": "Hi {first_name}, add a profile for someone at home so everyone gets their own recommendations and watch history under one plan.",
+        "call_to_action": "Add a profile"
+      }
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "overview": {
+    "total_users": 5000,
+    "churned_users": 2515,
+    "overall_churn_rate_pct": 50.3,
+    "total_mrr": 68417.0,
+    "mrr_at_risk": 27907.47,
+    "mrr_at_risk_pct": 40.79,
+    "projected_mrr_saved": 6976.87,
+    "save_rate_assumption": 0.25,
+    "avg_risk_score": 49.9
+  },
+  "risk_tier_counts": {
+    "Critical": 818,
+    "High": 1235,
+    "Medium": 1362,
+    "Low": 1585
+  },
+  "recommended_action_counts": {
+    "No Intervention (Monitor)": 1585,
+    "Automated Genre Re-Engagement Push": 1523,
+    "Auto-Pay Incentive + 15-Day Grace Lock": 902,
+    "Tier Downgrade Offer (to Basic or FFM Ad-Supported)": 703,
+    "Targeted Retention Outreach": 217,
+    "Multi-Profile Family Share Prompt": 70
+  },
+  "churn_by_subscription_type": [
+    {"group": "Basic", "users": 1661, "churned": 1027, "churn_rate_pct": 61.83},
+    {"group": "Standard", "users": 1646, "churned": 748, "churn_rate_pct": 45.44},
+    {"group": "Premium", "users": 1693, "churned": 740, "churn_rate_pct": 43.71}
+  ],
+  "churn_by_region": [
+    {"group": "Europe", "users": 867, "churned": 448, "churn_rate_pct": 51.67},
+    {"group": "South America", "users": 873, "churned": 449, "churn_rate_pct": 51.43},
+    {"group": "Asia", "users": 841, "churned": 426, "churn_rate_pct": 50.65},
+    {"group": "Oceania", "users": 765, "churned": 383, "churn_rate_pct": 50.07},
+    {"group": "North America", "users": 851, "churned": 421, "churn_rate_pct": 49.47},
+    {"group": "Africa", "users": 803, "churned": 388, "churn_rate_pct": 48.32}
+  ],
+  "churn_by_device": [
+    {"group": "Laptop", "users": 1006, "churned": 521, "churn_rate_pct": 51.79},
+    {"group": "Mobile", "users": 1004, "churned": 507, "churn_rate_pct": 50.5},
+    {"group": "Tablet", "users": 1048, "churned": 524, "churn_rate_pct": 50.0},
+    {"group": "TV", "users": 993, "churned": 496, "churn_rate_pct": 49.95},
+    {"group": "Desktop", "users": 949, "churned": 467, "churn_rate_pct": 49.21}
+  ],
+  "churn_by_inactivity_bucket": [
+    {"group": "0-7d", "users": 650, "churned": 87, "churn_rate_pct": 13.38},
+    {"group": "8-14d", "users": 559, "churned": 151, "churn_rate_pct": 27.01},
+    {"group": "15-30d", "users": 1322, "churned": 423, "churn_rate_pct": 32.0},
+    {"group": "30d+", "users": 2469, "churned": 1854, "churn_rate_pct": 75.09}
+  ],
+  "top_cohort_insights": [
+    {"cohort": "inactivity_bucket=30d+", "users": 2469, "churn_rate_pct": 75.09, "lift_vs_overall": 1.493, "excess_churners": 612.1, "mrr_at_risk": 23291.81, "avg_risk_score": 62.65},
+    {"cohort": "subscription_type=Basic", "users": 1661, "churn_rate_pct": 61.83, "lift_vs_overall": 1.229, "excess_churners": 191.5, "mrr_at_risk": 6275.02, "avg_risk_score": 50.18},
+    {"cohort": "payment_method=Crypto", "users": 995, "churn_rate_pct": 59.7, "lift_vs_overall": 1.187, "excess_churners": 93.5, "mrr_at_risk": 6014.69, "avg_risk_score": 50.26},
+    {"cohort": "number_of_profiles=1", "users": 972, "churn_rate_pct": 58.64, "lift_vs_overall": 1.166, "excess_churners": 81.1, "mrr_at_risk": 8281.9, "avg_risk_score": 61.65},
+    {"cohort": "number_of_profiles=3", "users": 994, "churn_rate_pct": 57.85, "lift_vs_overall": 1.15, "excess_churners": 75.0, "mrr_at_risk": 5940.65, "avg_risk_score": 50.93}
+  ]
+}
