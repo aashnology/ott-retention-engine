@@ -1,6 +1,8 @@
 # OTT Retention & YouTube Trending Analysis
 
-**Live OTT Dashboard:** [https://aashnology.github.io/ott-retention-engine/](https://aashnology.github.io/ott-retention-engine/)
+**Live OTT Dashboard:** [Netflix Dashboard](https://aashnology.github.io/ott-retention-engine/)
+
+**YouTube Trending & FilterCopy analysis:** [YouTube Deck (PDF)](Youtube/Aashna_-_Pocket_Aces_final_v2.pdf)
 
 This repository keeps both the Netflix OTT retention project and the YouTube Trending & FilterCopy analysis side by side, structured around a consolidated folder layout (`Netflix/` mirroring `Youtube/`).
 
